@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23469","multipleamazon_tabs1","chromium","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
+"","13394","multiple_tabs","webkit","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
+"","26863","multipleamazon_tabs1","firefox","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
+"","18405","multiple_tabs","firefox","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
+"","18274","multiple_tabs","chromium","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
+"","20398","multipleamazon_tabs1","webkit","2026-04-03","passed","2026-04-03","","tabs.spec.js","",""
